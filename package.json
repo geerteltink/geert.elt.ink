@@ -1,6 +1,6 @@
 {
   "name": "geert.elt.ink",
-  "version": "5.3.88",
+  "version": "5.3.89",
   "description": "A web developer's playground.",
   "author": "Geert Eltink",
   "license": "MIT",
@@ -53,7 +53,7 @@
     "prettier": "^3.10.1",
     "prettier-plugin-astro": "^1.1.2",
     "sanitize-html": "^2.18.2",
-    "stylelint": "^18.1.0",
+    "stylelint": "^18.2.0",
     "stylelint-config-recess-order": "^7.10.2",
     "stylelint-config-recommended": "^19.1.0",
     "stylelint-order": "^8.1.3",
