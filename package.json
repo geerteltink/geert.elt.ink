@@ -1,6 +1,6 @@
 {
   "name": "geert.elt.ink",
-  "version": "5.3.91",
+  "version": "5.3.92",
   "description": "A web developer's playground.",
   "author": "Geert Eltink",
   "license": "MIT",
@@ -22,11 +22,11 @@
     "lint:prettier": "prettier . --write --cache --list-different"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/mdx": "^8.2.0",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.7",
-    "@astrojs/vue": "^7.1.6",
-    "astro": "^7.4.14",
+    "@astrojs/vue": "^7.1.7",
+    "astro": "^7.5.0",
     "date-fns": "^4.4.0",
     "vue": "^3.5.47"
   },
@@ -36,7 +36,7 @@
     "@eslint/json": "^2.1.2",
     "@eslint/markdown": "^9.0.0",
     "@types/markdown-it": "^14.2.0",
-    "@types/node": "^26.6.11",
+    "@types/node": "^26.6.12",
     "@types/sanitize-html": "^2.16.2",
     "astro-eslint-parser": "^3.2.0",
     "autoprefixer": "^10.7.1",
