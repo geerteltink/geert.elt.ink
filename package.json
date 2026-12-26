@@ -1,6 +1,6 @@
 {
   "name": "geert.elt.ink",
-  "version": "5.3.95",
+  "version": "5.3.96",
   "description": "A web developer's playground.",
   "author": "Geert Eltink",
   "license": "MIT",
@@ -22,19 +22,19 @@
     "lint:prettier": "prettier . --write --cache --list-different"
   },
   "dependencies": {
-    "@astrojs/mdx": "^8.2.0",
+    "@astrojs/mdx": "^8.2.1",
     "@astrojs/rss": "^4.0.20",
     "@astrojs/sitemap": "^3.7.8",
     "@astrojs/vue": "^7.1.7",
-    "astro": "^7.5.2",
+    "astro": "^7.5.3",
     "date-fns": "^4.4.0",
-    "vue": "^3.5.47"
+    "vue": "^3.5.48"
   },
   "devDependencies": {
     "@astrojs/check": "^0.9.12",
     "@eslint/js": "^10.0.1",
     "@eslint/json": "^2.1.2",
-    "@eslint/markdown": "^9.0.0",
+    "@eslint/markdown": "^9.1.0",
     "@types/markdown-it": "^14.2.0",
     "@types/node": "^26.6.12",
     "@types/sanitize-html": "^2.16.2",
@@ -44,21 +44,21 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-astro": "^3.2.3",
     "eslint-plugin-prettier": "^5.5.7",
-    "markdown-it": "^15.1.0",
+    "markdown-it": "^15.2.1",
     "markdownlint": "^0.42.2",
     "markdownlint-cli": "^0.50.1",
     "npm-run-all2": "^9.1.0",
     "organize-imports-cli": "^1.0.3",
-    "oxlint": "^1.98.0",
+    "oxlint": "^1.99.0",
     "prettier": "^3.10.3",
     "prettier-plugin-astro": "^1.1.2",
     "sanitize-html": "^2.19.0",
-    "stylelint": "^18.2.0",
+    "stylelint": "^18.3.0",
     "stylelint-config-recess-order": "^7.10.2",
     "stylelint-config-recommended": "^19.1.0",
     "stylelint-order": "^9.0.0",
     "typescript": "^6.0.3",
-    "typescript-eslint": "^8.76.0"
+    "typescript-eslint": "^8.77.0"
   },
   "allowScripts": {
     "esbuild": true
